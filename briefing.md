@@ -1,38 +1,40 @@
 # Daily Briefing
 
-_Generated: 2026-11-29 15:48 UTC_
+_Generated: 2026-11-30 19:39 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot](https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung](https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Vorgezogene Neuwahl - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht](https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Gesetzliche Altersvorsorge - SPD-Chef Klingbeil wirbt für Schweitzers Renten-Konzept](https://www.deutschlandfunk.de/spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-konzept-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nach Besuch in Havanna - WHO-Direktor Tedros fordert Aufhebung der US-Sanktionen gegen Kuba](https://www.deutschlandfunk.de/who-direktor-tedros-fordert-aufhebung-der-us-sanktionen-gegen-kuba-102.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Krieg - In der Nacht erneut ukrainische und russische Angriffe](https://www.deutschlandfunk.de/in-der-nacht-erneut-ukrainische-und-russische-angriffe-102.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Straße von Hormus - Zwei Tanker laut iranischen Angaben auf Seeminen gefahren und in Brand geraten](https://www.deutschlandfunk.de/zwei-tanker-laut-iranischen-angaben-auf-seeminen-gefahren-und-in-brand-geraten-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nahost - Pakistan entsendet Truppen nach Saudi-Arabien](https://www.deutschlandfunk.de/pakistan-entsendet-truppen-nach-saudi-arabien-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Medienbericht - "Washington Post": Iran nutzte amerikanisches "Starlink"-Satellitensystem bei Angriffen auf US-Truppen](https://www.deutschlandfunk.de/washington-post-iran-nutzte-amerikanisches-starlink-satellitensystem-bei-angriffen-auf-us-truppen-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Fußball-Bundesliga - Jess Thorup wird neuer Trainer beim 1. FC Union Berlin](https://www.deutschlandfunk.de/jess-thorup-wird-neuer-trainer-beim-1-fc-union-berlin-102.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundesinnenminister - Dobrindt sieht angesichts von Spionage und Sabotage "Schattenfront" in Deutschland](https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Welt-Aids-Tag - HIV-Neuinfektionen in Deutschland leicht gestiegen](https://www.deutschlandfunk.de/hiv-neuinfektionen-in-deutschland-leicht-gestiegen-100.html)  
-  _Sun, 29 Nov 2026 16:03:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Regierung - Weitere Verhandlungen im Kanzleramt über die Rentenreform](https://www.deutschlandfunk.de/weitere-verhandlungen-im-kanzleramt-ueber-die-rentenreform-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Wirtschaft - Koalition einigt sich bei EEG-Novelle und Netzpaket](https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-104.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Wirtschaft - Verbraucherpreise im November voraussichtlich um 2,6 Prozent gestiegen](https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Stockholm - Kristersson wird erneut Regierungschef in Schweden](https://www.deutschlandfunk.de/kristersson-wird-erneut-regierungschef-in-schweden-102.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Extreme Parteien - Lauterbach kritisiert FDP-Spitze für Brandmauer-Beschluss](https://www.deutschlandfunk.de/lauterbach-kritisiert-fdp-spitze-fuer-brandmauer-beschluss-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Gefährdungslage - Trier: Gesuchter Verdächtiger offenbar festgenommen](https://www.deutschlandfunk.de/trier-gesuchter-verdaechtiger-offenbar-festgenommen-102.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Sachsen - Nach umstrittenem AfD-Beschluss: BSW-Landtagsabgeordnete treten aus Partei aus](https://www.deutschlandfunk.de/nach-umstrittenem-afd-beschluss-bsw-landtagsabgeordnete-treten-aus-partei-aus-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [In eigener Sache - Änderungen beim Deutschlandfunk](https://www.deutschlandfunk.de/aenderungen-beim-deutschlandfunk-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nach Angriff auf Drohnenfabrik - Estland schließt letzten Grenzübergang nach Russland](https://www.deutschlandfunk.de/estland-schliesst-letzten-grenzuebergang-nach-russland-102.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Corona-Schutzimpfung - Bundesgerichtshof: Bund haftet für Impfschäden nach Fehler bei Corona-Impfung](https://www.deutschlandfunk.de/bundesgerichtshof-bund-haftet-fuer-impfschaeden-nach-fehler-bei-corona-impfung-102.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Technische Störung - Online-Banking bei mehreren Banken nur eingeschränkt verfügbar](https://www.deutschlandfunk.de/online-banking-bei-mehreren-banken-nur-eingeschraenkt-verfuegbar-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Rechtsstreit wegen Foto - Travestiekünstler setzt sich gegen AfD-Kreisverband durch](https://www.deutschlandfunk.de/travestiekuenstler-setzt-sich-gegen-afd-kreisverband-durch-100.html)  
+  _Mon, 30 Nov 2026 20:30:55 +0100_ · paywall: `False`
 
 ## international
 
+- **The Guardian** — [Civilians reportedly killed in wave of covert UAE-US strikes in Somalia](https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state)  
+  _Mon, 30 Nov 2026 05:00:30 GMT_ · paywall: `False`
 - **The Guardian** — [Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind](https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind)  
   _Fri, 27 Nov 2026 06:00:56 GMT_ · paywall: `False`
 - **The Guardian** — [‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record](https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general)  
@@ -41,8 +43,8 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Thu, 26 Nov 2026 00:39:10 GMT_ · paywall: `False`
 - **The Guardian** — [Swiss tourist killed and British and Americans injured by elephants in Cameroon](https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon)  
   _Wed, 25 Nov 2026 14:03:18 GMT_ · paywall: `False`
-- **The Guardian** — [Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini](https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini)  
-  _Wed, 25 Nov 2026 11:28:05 GMT_ · paywall: `False`
+- **The Guardian** — [Man who stole Meta glasses accidentally recorded himself with them, Canadian police say](https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada)  
+  _Mon, 30 Nov 2026 18:21:19 GMT_ · paywall: `False`
 - **The Guardian** — [Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island](https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds)  
   _Sun, 29 Nov 2026 15:00:12 GMT_ · paywall: `False`
 - **The Guardian** — [Rivers overflow in Peru and Ecuador as powerful El Niño drenches region](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)  
@@ -51,9 +53,7 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Sat, 28 Nov 2026 18:44:41 GMT_ · paywall: `False`
 - **The Guardian** — [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)  
   _Sat, 28 Nov 2026 16:00:44 GMT_ · paywall: `False`
-- **The Guardian** — [Argentina fails to block oil drilling off Falkland Islands](https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal)  
-  _Sat, 28 Nov 2026 13:22:10 GMT_ · paywall: `False`
-- **The Guardian** — [Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges](https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs)  
-  _Sun, 29 Nov 2026 04:00:04 GMT_ · paywall: `False`
-- **The Guardian** — [‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade](https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china)  
-  _Sun, 29 Nov 2026 01:41:18 GMT_ · paywall: `False`
+- **The Guardian** — [Xi Jinping invites Kim Jong-un to China for state visit](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)  
+  _Mon, 30 Nov 2026 15:10:33 GMT_ · paywall: `False`
+- **The Guardian** — [Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs)  
+  _Mon, 30 Nov 2026 12:03:53 GMT_ · paywall: `False`
