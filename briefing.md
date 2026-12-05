@@ -1,35 +1,35 @@
 # Daily Briefing
 
-_Generated: 2026-12-04 15:15 UTC_
+_Generated: 2026-12-05 15:53 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Innere Sicherheit - Innenministerkonferenz einigt sich auf Drohnenabwehrstrategie](https://www.deutschlandfunk.de/innenministerkonferenz-einigt-sich-auf-drohnenabwehrstrategie-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Reform - Was künftig in der Pflege gelten soll](https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sozialpolitik - Koalition einigt sich auf Änderungen an Pflegereform](https://www.deutschlandfunk.de/koalition-einigt-sich-auf-aenderungen-an-pflegereform-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Konferenz in Paris - Europäische Staaten weiten Sanktionen gegen russische Schattenflotte aus](https://www.deutschlandfunk.de/europaeische-staaten-weiten-sanktionen-gegen-russische-schattenflotte-aus-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Russische Bedrohung - Österreich verlängert Wehrdienst auf neun Monate](https://www.deutschlandfunk.de/oesterreich-verlaengert-wehrdienst-auf-neun-monate-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Berlin - Bundestag verschärft Kontrollen an seinen Eingängen](https://www.deutschlandfunk.de/bundestag-verschaerft-kontrollen-an-seinen-eingaengen-102.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Wirtschaft - VW-Tarifstreit: IG Metall schlägt Fortsetzung im Januar vor](https://www.deutschlandfunk.de/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nahost - Machtkampf im Irak - Al-Sadr mobilisiert Zehntausende für Regierung](https://www.deutschlandfunk.de/machtkampf-im-irak-al-sadr-mobilisiert-zehntausende-fuer-regierung-102.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sachsen-Anhalt - Kandidatin Grimm-Benne: Will AfD-Ministerpräsident in Sachsen-Anhalt verhindern](https://www.deutschlandfunk.de/kandidatin-grimm-benne-will-afd-ministerpraesident-in-sachsen-anhalt-verhindern-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Fünf Tote in russischem Atomforschungsinstitut - Offenbar Sprengstoffexplosion bei der Produktion konventioneller Geschosse](https://www.deutschlandfunk.de/offenbar-sprengstoffexplosion-bei-der-produktion-konventioneller-geschosse-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Schweiz - OSZE-Konferenz einigt sich nicht auf neuen Vorsitz](https://www.deutschlandfunk.de/osze-konferenz-einigt-sich-nicht-auf-neuen-vorsitz-100.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nordrhein-Westfalen - Sondersitzung im Landtag: Wüst verspricht Ford-Beschäftigten Unterstützung](https://www.deutschlandfunk.de/sondersitzung-im-landtag-wuest-verspricht-ford-beschaeftigten-unterstuetzung-102.html)  
-  _Fri, 04 Dec 2026 16:11:30 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Christdemokraten - Bundestagsabgeordneter Müller ist neuer CDU-Vorsitzender in Sachsen-Anhalt](https://www.deutschlandfunk.de/bundestagsabgeordneter-mueller-ist-neuer-cdu-vorsitzender-in-sachsen-anhalt-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Bundesparteitag in Berlin - Grüne wollen mit neuem Wirtschaftskurs zurück in die Regierung](https://www.deutschlandfunk.de/gruene-wollen-mit-neuem-wirtschaftskurs-zurueck-in-die-regierung-102.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — ["Interview der Woche" - Grünen-Vorsitzender Banaszak wirbt für Kurswechsel im Umgang mit AfD-Wählern](https://www.deutschlandfunk.de/gruenen-vorsitzender-banaszak-wirbt-fuer-kurswechsel-im-umgang-mit-afd-waehlern-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Parteien - BSW verliert nach Parteitagsbeschluss zur AfD weitere Gründungsmitglieder und Großspender](https://www.deutschlandfunk.de/bsw-verliert-nach-parteitagsbeschluss-zur-afd-weitere-gruendungsmitglieder-und-grossspender-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Stadt Aachen - Kanadischer Premierminister Mark Carney erhält Internationalen Karlspreis 2027](https://www.deutschlandfunk.de/kanadischer-premierminister-mark-carney-erhaelt-internationalen-karlspreis-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Angebliches Telefonat von Macron und Burnham - Russland nennt Gespräche mit Europa sinnlos](https://www.deutschlandfunk.de/russland-nennt-gespraeche-mit-europa-sinnlos-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nach Atomzwischenfall - Bundesamt misst keinen Anstieg von Radioaktivität](https://www.deutschlandfunk.de/bundesamt-misst-keinen-anstieg-von-radioaktivitaet-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Russischer Angriffsgriff - Britischer Geheimdienst schätzt: 600.000 russische Soldaten in der Ukraine getötet](https://www.deutschlandfunk.de/britischer-geheimdienst-schaetzt-600-000-russische-soldaten-in-der-ukraine-getoetet-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Krieg in der Ukraine - Mehrere Tote nach russischen Luftangriffen auf Kiew und weitere Regionen](https://www.deutschlandfunk.de/mehrere-tote-nach-russischen-luftangriffen-auf-kiew-und-weitere-regionen-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Ukraine-Krieg - Russland-Experte Yusupov erwartet weitere Eskalation im Winter](https://www.deutschlandfunk.de/russland-experte-yusupov-erwartet-weitere-eskalation-im-winter-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Diplomatie - Wadephul reist nach Pakistan und China](https://www.deutschlandfunk.de/wadephul-reist-nach-pakistan-und-china-102.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Tag des Ehrenamts - Brandenburgs Ministerpräsident Woidke ehrt Engagierte aus dem ganzen Bundesland](https://www.deutschlandfunk.de/brandenburgs-ministerpraesident-woidke-ehrt-engagierte-aus-dem-ganzen-bundesland-100.html)  
+  _Sat, 05 Dec 2026 16:39:57 +0100_ · paywall: `False`
 
 ## international
 
@@ -43,17 +43,17 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Thu, 03 Dec 2026 00:01:35 GMT_ · paywall: `False`
 - **The Guardian** — [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)  
   _Wed, 02 Dec 2026 16:56:00 GMT_ · paywall: `False`
+- **The Guardian** — [Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana](https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot)  
+  _Sat, 05 Dec 2026 06:33:58 GMT_ · paywall: `False`
+- **The Guardian** — [Thousands flock to Cuban beach in search of shipwreck’s washed-up goods](https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima)  
+  _Fri, 04 Dec 2026 18:38:47 GMT_ · paywall: `False`
 - **The Guardian** — [Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown](https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela)  
   _Fri, 04 Dec 2026 14:14:50 GMT_ · paywall: `False`
 - **The Guardian** — [‘We see you, we feel you’: Barbados honours enslaved men, women and children](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)  
   _Fri, 04 Dec 2026 14:00:55 GMT_ · paywall: `False`
 - **The Guardian** — [‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’](https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris)  
   _Fri, 04 Dec 2026 13:55:17 GMT_ · paywall: `False`
-- **The Guardian** — [Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects](https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics)  
-  _Fri, 04 Dec 2026 05:24:32 GMT_ · paywall: `False`
-- **The Guardian** — [Head of Canada’s human rights museum resigns over Palestine exhibit controversy](https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine)  
-  _Thu, 03 Dec 2026 20:07:38 GMT_ · paywall: `False`
-- **The Guardian** — [Riots linked to Papua independence movement kill at least 64 in Indonesia](https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia)  
-  _Fri, 04 Dec 2026 14:46:45 GMT_ · paywall: `False`
-- **The Guardian** — [Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder](https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois)  
-  _Fri, 04 Dec 2026 05:24:48 GMT_ · paywall: `False`
+- **The Guardian** — [Twenty-six killed in China after truck catches fire in expressway tunnel](https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel)  
+  _Sat, 05 Dec 2026 13:01:34 GMT_ · paywall: `False`
+- **The Guardian** — [China’s electric vehicle price war is coming to Britain, Geely boss says](https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says)  
+  _Sat, 05 Dec 2026 11:00:24 GMT_ · paywall: `False`
