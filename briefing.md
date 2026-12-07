@@ -1,35 +1,35 @@
 # Daily Briefing
 
-_Generated: 2026-12-06 15:54 UTC_
+_Generated: 2026-12-07 20:05 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab](https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor](https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Frist läuft ab - Eisenkot führt weitere Gespräche zu Regierungsbildung](https://www.deutschlandfunk.de/eisenkot-fuehrt-weitere-gespraeche-zu-regierungsbildung-100.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Parteitag in Berlin - Grüne fordern mehr Engagement für Entwicklung europäischer KI](https://www.deutschlandfunk.de/gruene-fordern-mehr-engagement-fuer-entwicklung-europaeischer-ki-102.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Saisonfinale - Verstappen gewinnt Formel-1-Rennen in Abu Dhabi](https://www.deutschlandfunk.de/verstappen-gewinnt-formel-1-rennen-in-abu-dhabi-102.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Afrika - Mehr als 70 Tote bei Angriffen in Nigeria](https://www.deutschlandfunk.de/mehr-als-70-tote-bei-angriffen-in-nigeria-102.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Zweitägiger Einsatz - Polizei im Norden kontrolliert Bahnreisende und stellt Waffen sicher](https://www.deutschlandfunk.de/polizei-im-norden-kontrolliert-bahnreisende-und-stellt-waffen-sicher-100.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Naher Osten - Bundespräsident Steinmeier: Krieg gegen den Iran war "unklug und vermeidbar"](https://www.deutschlandfunk.de/bundespraesident-steinmeier-krieg-gegen-den-iran-war-unklug-und-vermeidbar-110.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sachsen-Anhalt - CDU-Generalsekretärin Hoppermann warnt vor Wahl von Siegmund](https://www.deutschlandfunk.de/cdu-generalsekretaerin-hoppermann-warnt-vor-wahl-von-siegmund-104.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nahost - Israel tötet Militärchef der Hamas im Gazastreifen](https://www.deutschlandfunk.de/israel-toetet-militaerchef-der-hamas-im-gazastreifen-108.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Australien - Tausende gedenken in Sydney der Opfer des Anschlags von Bondi Beach](https://www.deutschlandfunk.de/tausende-gedenken-in-sydney-der-opfer-des-anschlags-von-bondi-beach-100.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Transportfahrer getötet - Kämpfe beeinträchtigen Hilfe für Ebola-Patienten in Demokratischer Republik Kongo](https://www.deutschlandfunk.de/kaempfe-beeintraechtigen-hilfe-fuer-ebola-patienten-in-demokratischer-republik-kongo-100.html)  
-  _Sun, 06 Dec 2026 16:52:10 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Sachsen-Anhalt - SPD und Grüne wollen CDU-Kandidatin Zieschang unterstützen - Sozialdemokratin Grimm-Benne zieht zurück](https://www.deutschlandfunk.de/spd-und-gruene-wollen-cdu-kandidatin-zieschang-unterstuetzen-sozialdemokratin-grimm-benne-zieht-zuru-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab](https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Energiepolitik - Wirtschaftsministerin Reiche bekräftigt ihre Forderung nach Kürzungen bei der Ökostromforderung](https://www.deutschlandfunk.de/wirtschaftsministerin-reiche-bekraeftigt-ihre-forderung-nach-kuerzungen-bei-der-oekostromforderung-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Justiz - BGH bestätigt Urteil in Berliner Stasi-Mordprozess](https://www.deutschlandfunk.de/bgh-bestaetigt-urteil-in-berliner-stasi-mordprozess-102.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Finanzen  - Designierter EZB-Chef Hernández de Cos will Preis- und Finanzstabilität bewahren](https://www.deutschlandfunk.de/designierter-ezb-chef-hern-ndez-de-cos-will-preis-und-finanzstabilitaet-bewahren-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Altersvorsorge - CDU-Generalsekretärin: Rentenkompromiss so nicht mehrheitsfähig](https://www.deutschlandfunk.de/cdu-generalsekretaerin-rentenkompromiss-so-nicht-mehrheitsfaehig-102.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Autobranche - Audi-Werk in Neckarsulm soll bleiben, auch Beschluss für geplanten US-Standort](https://www.deutschlandfunk.de/audi-werk-in-neckarsulm-soll-bleiben-auch-beschluss-fuer-geplanten-us-standort-102.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Niedersachsen - AfD-Politiker Moriße scheitert mit Einspruch gegen Ausschluss von Oberbürgermeisterwahl in Wilhelmshaven](https://www.deutschlandfunk.de/afd-politiker-morisse-scheitert-mit-einspruch-gegen-ausschluss-von-oberbuergermeisterwahl-in-wilhelm-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Sudan - HRW-Bericht: Emirate bildeten Söldner für Krieg aus](https://www.deutschlandfunk.de/hrw-bericht-emirate-bildeten-soeldner-fuer-krieg-aus-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Myanmar - UNO-Menschenrechtskommisar Türk: Attacken auf Rohingya gehen nach Völkermord-Urteil weiter](https://www.deutschlandfunk.de/uno-menschenrechtskommisar-tuerk-attacken-auf-rohingya-gehen-nach-voelkermord-urteil-weiter-100.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Besuch in Peking - Wadephul vorsichtig optimistisch nach Gesprächen in China](https://www.deutschlandfunk.de/wadephul-vorsichtig-optimistisch-nach-gespraechen-in-china-104.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Landgericht Hamburg - Nach "White Tiger"-Urteil: Missbrauchsbeauftragte Claus fordert mehr Schutz im Netz](https://www.deutschlandfunk.de/nach-white-tiger-urteil-missbrauchsbeauftragte-claus-fordert-mehr-schutz-im-netz-102.html)  
+  _Mon, 07 Dec 2026 20:57:05 +0100_ · paywall: `False`
 
 ## international
 
@@ -43,17 +43,17 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Thu, 03 Dec 2026 00:01:35 GMT_ · paywall: `False`
 - **The Guardian** — [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)  
   _Wed, 02 Dec 2026 16:56:00 GMT_ · paywall: `False`
+- **The Guardian** — [Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida](https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida)  
+  _Mon, 07 Dec 2026 17:22:04 GMT_ · paywall: `False`
+- **The Guardian** — [‘Black people are on the outskirts’: map project reveals racial segregation in Brazil](https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil)  
+  _Mon, 07 Dec 2026 11:00:24 GMT_ · paywall: `False`
 - **The Guardian** — [Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana](https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot)  
   _Sat, 05 Dec 2026 06:33:58 GMT_ · paywall: `False`
 - **The Guardian** — [Thousands flock to Cuban beach in search of shipwreck’s washed-up goods](https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima)  
   _Fri, 04 Dec 2026 18:38:47 GMT_ · paywall: `False`
 - **The Guardian** — [Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown](https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela)  
   _Fri, 04 Dec 2026 14:14:50 GMT_ · paywall: `False`
-- **The Guardian** — [‘We see you, we feel you’: Barbados honours enslaved men, women and children](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)  
-  _Fri, 04 Dec 2026 14:00:55 GMT_ · paywall: `False`
-- **The Guardian** — [‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’](https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris)  
-  _Fri, 04 Dec 2026 13:55:17 GMT_ · paywall: `False`
+- **The Guardian** — [North Korea calls on its citizens to crowdfund warship construction](https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un)  
+  _Mon, 07 Dec 2026 05:58:28 GMT_ · paywall: `False`
 - **The Guardian** — [Australia lags behind Asian trading partners in electrification, report finds](https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification)  
   _Sun, 06 Dec 2026 14:01:00 GMT_ · paywall: `False`
-- **The Guardian** — [Twenty-six killed in China after truck catches fire in expressway tunnel](https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel)  
-  _Sat, 05 Dec 2026 13:01:34 GMT_ · paywall: `False`
