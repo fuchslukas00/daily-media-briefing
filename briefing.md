@@ -1,59 +1,59 @@
 # Daily Briefing
 
-_Generated: 2026-12-09 21:33 UTC_
+_Generated: 2026-12-10 23:21 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Berlin - Bundestag stimmt für die Einführung der Widerspruchsregelung bei der Organspende](https://www.deutschlandfunk.de/bundestag-stimmt-fuer-die-einfuehrung-der-widerspruchsregelung-bei-der-organspende-102.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundestag - Widerspruchsregelung beschlossen: Worum geht es bei der Organspende-Entscheidung?](https://www.deutschlandfunk.de/widerspruchsregelung-beschlossen-worum-geht-es-bei-der-organspende-entscheidung-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Parteien - Schwesig kündigt Kandidatur für SPD-Vorsitz an](https://www.deutschlandfunk.de/schwesig-kuendigt-kandidatur-fuer-spd-vorsitz-an-102.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [AfD-Ministerpräsident - Altkanzlerin Merkel ruft demokratische Parteien zum Handeln auf - "Aber auch vermitteln, was Politik nicht leisten kann"](https://www.deutschlandfunk.de/altkanzlerin-merkel-ruft-demokratische-parteien-zum-handeln-auf-aber-auch-vermitteln-was-politik-nic-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Wirtschaft - US-Notenbank Fed erhöht Leitzins zum zweiten Mal in diesem Jahr, Auswirkungen auch auf Europa](https://www.deutschlandfunk.de/us-notenbank-fed-erhoeht-leitzins-zum-zweiten-mal-in-diesem-jahr-auswirkungen-auch-auf-europa-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Libanon - Wadephul besorgt über Hisbollah-Machtprobe](https://www.deutschlandfunk.de/wadephul-besorgt-ueber-hisbollah-machtprobe-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Ukraine-Krieg - Tote und Verletzte durch Angriffe auf Südrussland](https://www.deutschlandfunk.de/tote-und-verletzte-durch-angriffe-auf-suedrussland-102.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Verkehrspolitik - EU-Verhandlungsrunde zu Verbrenner-Zukunft vertagt](https://www.deutschlandfunk.de/eu-verhandlungsrunde-zu-verbrenner-zukunft-vertagt-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Parlament - Tumulte im Bundestag bei Merz-Befragung](https://www.deutschlandfunk.de/tumulte-im-bundestag-bei-merz-befragung-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Berlin - Merz betont im Bundestag Wehrhaftigkeit der Demokratie: Rechtsstaat wurde nicht abgewählt](https://www.deutschlandfunk.de/merz-betont-im-bundestag-wehrhaftigkeit-der-demokratie-rechtsstaat-wurde-nicht-abgewaehlt-102.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundespräsident - Steinmeier: Sorge der Menschen in Sachsen-Anhalt ist berechtigt](https://www.deutschlandfunk.de/steinmeier-sorge-der-menschen-in-sachsen-anhalt-ist-berechtigt-102.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Wahl von Siegmund - AfD-Chefin Weidel fordert CDU zur Zusammenarbeit in Sachsen-Anhalt auf](https://www.deutschlandfunk.de/afd-chefin-weidel-fordert-cdu-zur-zusammenarbeit-in-sachsen-anhalt-auf-100.html)  
-  _Wed, 09 Dec 2026 22:26:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab](https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an](https://www.deutschlandfunk.de/ursula-von-der-leyen-strebt-keine-dritte-amtszeit-an-104.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — ["American Pie" - US-Sänger Don McLean gestorben](https://www.deutschlandfunk.de/us-saenger-don-mclean-gestorben-102.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Pflegeversicherung - Bundestag stimmt über Pflegereform ab](https://www.deutschlandfunk.de/bundestag-stimmt-ueber-pflegereform-ab-100.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [USA - Gericht erhöht Haftstrafe für Rushdie-Angreifer auf 35 Jahre](https://www.deutschlandfunk.de/gericht-erhoeht-haftstrafe-fuer-rushdie-angreifer-auf-35-jahre-100.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [ARD-Informationen - SPD-Chef Klingbeil sucht offenbar Kandidaten für neuen Parteivorsitz - Bremens Bürgermeister Bovenschulte angesprochen](https://www.deutschlandfunk.de/spd-chef-klingbeil-sucht-offenbar-kandidaten-fuer-neuen-parteivorsitz-bremens-buergermeister-bovensc-106.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Berlin - Ministerpräsidentenkonferenz: Kanzler Merz betont Einigkeit trotz Differenzen mit AfD-Regierungschef Siegmund](https://www.deutschlandfunk.de/ministerpraesidentenkonferenz-kanzler-merz-betont-einigkeit-trotz-differenzen-mit-afd-regierungschef-106.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Fußball - Hoffenheim und Leverkusen gewinnen in Europa League - Sieg für Freiburg in der Conference League](https://www.deutschlandfunk.de/hoffenheim-und-leverkusen-gewinnen-in-europa-league-sieg-fuer-freiburg-in-der-conference-league-100.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Fußball - Hoffenheim gewinnt in Europa League - Sieg für Freiburg in der Conference League](https://www.deutschlandfunk.de/hoffenheim-gewinnt-in-europa-league-sieg-fuer-freiburg-in-der-conference-league-110.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Mercedes-Benz - Aufsichtsrat stimmt Pakt zur Standortsicherung zu](https://www.deutschlandfunk.de/aufsichtsrat-stimmt-pakt-zur-standortsicherung-zu-108.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt](https://www.deutschlandfunk.de/reform-der-oekostromfoerderung-und-netzpaket-sowie-neues-baurecht-gebilligt-102.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Sachsen-Anhalt - AfD-Fraktion reicht Antrag zur Kündigung von Rundfunkstaatsverträgen ein - Haushaltsperre verhängt](https://www.deutschlandfunk.de/afd-fraktion-reicht-antrag-zur-kuendigung-von-rundfunkstaatsvertraegen-ein-haushaltsperre-verhaengt-108.html)  
+  _Thu, 10 Dec 2026 23:26:00 +0100_ · paywall: `False`
 
 ## international
 
-- **The Guardian** — [Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar)  
-  _Wed, 09 Dec 2026 16:00:02 GMT_ · paywall: `False`
-- **The Guardian** — [Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement](https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23)  
-  _Wed, 09 Dec 2026 11:00:38 GMT_ · paywall: `False`
-- **The Guardian** — [Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’](https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees)  
-  _Wed, 09 Dec 2026 11:00:37 GMT_ · paywall: `False`
-- **The Guardian** — [‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa](https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights)  
-  _Wed, 09 Dec 2026 06:00:03 GMT_ · paywall: `False`
-- **The Guardian** — [Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese](https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese)  
-  _Tue, 08 Dec 2026 12:40:52 GMT_ · paywall: `False`
-- **The Guardian** — [Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US](https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us)  
-  _Wed, 09 Dec 2026 19:04:07 GMT_ · paywall: `False`
-- **The Guardian** — [CIA downplayed Havana syndrome medical findings, House committee report finds](https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia)  
-  _Wed, 09 Dec 2026 05:03:03 GMT_ · paywall: `False`
-- **The Guardian** — [ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack](https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting)  
-  _Wed, 09 Dec 2026 00:37:21 GMT_ · paywall: `False`
-- **The Guardian** — [Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains](https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections)  
-  _Tue, 08 Dec 2026 16:52:36 GMT_ · paywall: `False`
-- **The Guardian** — [Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida](https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida)  
-  _Mon, 07 Dec 2026 17:22:04 GMT_ · paywall: `False`
-- **The Guardian** — [New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules](https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz)  
-  _Wed, 09 Dec 2026 04:31:29 GMT_ · paywall: `False`
-- **The Guardian** — [Australian man accused of murdering Thai teenager to take stand after chaotic day in court](https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb)  
-  _Wed, 09 Dec 2026 02:14:23 GMT_ · paywall: `False`
+- **The Guardian** — [Home Office bans all Eritreans from visiting UK in unprecedented move](https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits)  
+  _Thu, 10 Dec 2026 17:42:51 GMT_ · paywall: `False`
+- **The Guardian** — [Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister](https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators)  
+  _Thu, 10 Dec 2026 12:00:27 GMT_ · paywall: `False`
+- **The Guardian** — [Top retailers sold real ostrich feathers labelled as fake, investigation finds](https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds)  
+  _Thu, 10 Dec 2026 06:00:20 GMT_ · paywall: `False`
+- **The Guardian** — [UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan](https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan)  
+  _Thu, 10 Dec 2026 06:00:20 GMT_ · paywall: `False`
+- **The Guardian** — [Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water](https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water)  
+  _Thu, 10 Dec 2026 06:00:19 GMT_ · paywall: `False`
+- **The Guardian** — [Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed](https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed)  
+  _Thu, 10 Dec 2026 20:13:00 GMT_ · paywall: `False`
+- **The Guardian** — [Canada launches first foreign spy agency ‘to determine own destiny’](https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency)  
+  _Thu, 10 Dec 2026 20:12:34 GMT_ · paywall: `False`
+- **The Guardian** — [Chileans turn on far-right president who took power after election landslide](https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast)  
+  _Thu, 10 Dec 2026 11:00:26 GMT_ · paywall: `False`
+- **The Guardian** — [Colombia president says his helicopter targeted in drone attack](https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack)  
+  _Wed, 09 Dec 2026 23:29:12 GMT_ · paywall: `False`
+- **The Guardian** — [Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs](https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour)  
+  _Wed, 09 Dec 2026 22:21:04 GMT_ · paywall: `False`
+- **The Guardian** — [China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might)  
+  _Thu, 10 Dec 2026 01:56:53 GMT_ · paywall: `False`
+- **The Guardian** — [US seismologist was put on ‘secret’ trial in China because he is American, wife says](https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting)  
+  _Thu, 10 Dec 2026 01:08:08 GMT_ · paywall: `False`
