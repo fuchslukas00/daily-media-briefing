@@ -1,35 +1,35 @@
 # Daily Briefing
 
-_Generated: 2026-12-11 23:51 UTC_
+_Generated: 2026-12-12 22:38 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Ukraine-Krieg - Kreml sagt befristete Feuerpausen zu - 25 Tote bei russischen Angriffen auf Nahverkehr in der Ukraine](https://www.deutschlandfunk.de/kreml-sagt-befristete-feuerpausen-zu-25-tote-bei-russischen-angriffen-auf-nahverkehr-in-der-ukraine-104.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Neue Parteispitze - Klingbeil kandidiert nicht erneut als SPD-Vorsitzender](https://www.deutschlandfunk.de/klingbeil-kandidiert-nicht-erneut-als-spd-vorsitzender-104.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nach RegierungswechseI - Neuer isralischer Verteidigungsminister Lieberman will gegen radikale Siedler vorgehen](https://www.deutschlandfunk.de/neuer-isralischer-verteidigungsminister-lieberman-will-gegen-radikale-siedler-vorgehen-102.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sachsen-Anhalt - Demonstrationen gegen AfD-Regierung in mehr als 40 Städten](https://www.deutschlandfunk.de/demonstrationen-gegen-afd-regierung-in-mehr-als-40-staedten-100.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sachsen-Anhalt - AfD-Landesregierung kündigt schnelle Umsetzung ihres 100-Tage-Programms an](https://www.deutschlandfunk.de/afd-landesregierung-kuendigt-schnelle-umsetzung-ihres-100-tage-programms-an-102.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Interview der Woche - Bundeslandwirtschaftsminister Rainer räumt verzögerte Auszahlung von EU-Düngemittelbeihilfe ein](https://www.deutschlandfunk.de/bundeslandwirtschaftsminister-rainer-raeumt-verzoegerte-auszahlung-von-eu-duengemittelbeihilfe-ein-106.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundestagsbeschluss - Wohngelderhöhung 2027 fällt aus](https://www.deutschlandfunk.de/wohngelderhoehung-2027-faellt-aus-104.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Sozialversicherung - Bundestag stimmt für erste Stufe der Pflegereform](https://www.deutschlandfunk.de/bundestag-stimmt-fuer-erste-stufe-der-pflegereform-104.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Binnenmarkt - EU-Finanzminister legen höhere Mindeststeuer auf Zigaretten, E-Zigaretten und Tabakerhitzer fest](https://www.deutschlandfunk.de/eu-finanzminister-legen-hoehere-mindeststeuer-auf-zigaretten-e-zigaretten-und-tabakerhitzer-fest-102.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Volksverhetzende Parolen - Braunschweig: Ermittlungen nach Vorfall mit Marine-Soldaten](https://www.deutschlandfunk.de/braunschweig-ermittlungen-nach-vorfall-mit-marine-soldaten-102.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Diplomatie - Putin: USA wollen inhaftierten russischen Korrespondenten freilassen](https://www.deutschlandfunk.de/putin-usa-wollen-inhaftierten-russischen-korrespondenten-freilassen-104.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Parteien - Linke versucht europäischen Schulterschluss gegen rechts](https://www.deutschlandfunk.de/linke-versucht-europaeischen-schulterschluss-gegen-rechts-106.html)  
-  _Sat, 12 Dec 2026 00:46:35 +0100_ · paywall: `False`
+- **ZDF heute** — [Suche nach Doppelspitze: Die SPD im Winterblues](https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html)  
+  _Sat, 12 Dec 2026 19:15:00 +0100_ · paywall: `False`
+- **ZDF heute** — [SPD nominiert Schwesig als "Teil einer Doppelspitze"](https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html)  
+  _Sat, 12 Dec 2026 12:55:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Weshalb Klingbeil nicht wieder antritt - und wer folgen könnte](https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html)  
+  _Fri, 11 Dec 2026 20:27:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Sabotage in Serbien? Was bekannt ist - und was nicht](https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html)  
+  _Sat, 12 Dec 2026 19:54:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Explosion in Serbien: Elf Tote und fast 1.800 Verletzte](https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html)  
+  _Sat, 12 Dec 2026 19:42:00 +0100_ · paywall: `False`
+- **ZDF heute** — ["Sehr viel Spekulation im Raum"](https://www.zdfheute.de/video/zdfheute-live/explosion-sprengstofffabrik-serbien-bewerunge-100.html)  
+  _Sat, 12 Dec 2026 15:39:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Immobilien zum Spottpreis - und trotzdem keine Käufer](https://www.zdfheute.de/politik/deutschland/immobilien-sachsen-wohnung-haus-immobilienmarkt-ostdeutschland-100.html)  
+  _Sat, 12 Dec 2026 18:31:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Fußball-Bundesliga und Rugby-Star Anton Segner im Studio](https://www.zdf.de/video/shows/das-aktuelle-sportstudio-220/das-aktuelle-sportstudio-vom-12-dezember-2026-100)  
+  _Sat, 12 Dec 2026 23:30:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Explosion in Serbien: Tote und Verletzte](https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html)  
+  _Sat, 12 Dec 2026 21:25:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Haus hebt ab – wie im Pixar Film "Oben"](https://www.zdfheute.de/video/panorama-ballon-haus-video-100.html)  
+  _Sat, 12 Dec 2026 19:24:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Warum ist "Maxton Hall" so erfolgreich?](https://www.zdfheute.de/video/serienhit-maxton-hall-video-100.html)  
+  _Sat, 12 Dec 2026 14:24:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Mode für Menschen im Rollstuhl](https://www.zdfheute.de/video/panorama-mode-inklusiv-barrierefrei-video-100.html)  
+  _Sat, 12 Dec 2026 11:10:00 +0100_ · paywall: `False`
 
 ## international
 
