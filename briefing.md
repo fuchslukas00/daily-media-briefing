@@ -1,35 +1,35 @@
 # Daily Briefing
 
-_Generated: 2026-12-12 22:38 UTC_
+_Generated: 2026-12-13 22:06 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **ZDF heute** — [Suche nach Doppelspitze: Die SPD im Winterblues](https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html)  
-  _Sat, 12 Dec 2026 19:15:00 +0100_ · paywall: `False`
-- **ZDF heute** — [SPD nominiert Schwesig als "Teil einer Doppelspitze"](https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html)  
-  _Sat, 12 Dec 2026 12:55:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Weshalb Klingbeil nicht wieder antritt - und wer folgen könnte](https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html)  
-  _Fri, 11 Dec 2026 20:27:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Sabotage in Serbien? Was bekannt ist - und was nicht](https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html)  
-  _Sat, 12 Dec 2026 19:54:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Explosion in Serbien: Elf Tote und fast 1.800 Verletzte](https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html)  
-  _Sat, 12 Dec 2026 19:42:00 +0100_ · paywall: `False`
-- **ZDF heute** — ["Sehr viel Spekulation im Raum"](https://www.zdfheute.de/video/zdfheute-live/explosion-sprengstofffabrik-serbien-bewerunge-100.html)  
-  _Sat, 12 Dec 2026 15:39:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Immobilien zum Spottpreis - und trotzdem keine Käufer](https://www.zdfheute.de/politik/deutschland/immobilien-sachsen-wohnung-haus-immobilienmarkt-ostdeutschland-100.html)  
-  _Sat, 12 Dec 2026 18:31:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Fußball-Bundesliga und Rugby-Star Anton Segner im Studio](https://www.zdf.de/video/shows/das-aktuelle-sportstudio-220/das-aktuelle-sportstudio-vom-12-dezember-2026-100)  
-  _Sat, 12 Dec 2026 23:30:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Explosion in Serbien: Tote und Verletzte](https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html)  
-  _Sat, 12 Dec 2026 21:25:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Haus hebt ab – wie im Pixar Film "Oben"](https://www.zdfheute.de/video/panorama-ballon-haus-video-100.html)  
-  _Sat, 12 Dec 2026 19:24:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Warum ist "Maxton Hall" so erfolgreich?](https://www.zdfheute.de/video/serienhit-maxton-hall-video-100.html)  
-  _Sat, 12 Dec 2026 14:24:00 +0100_ · paywall: `False`
-- **ZDF heute** — [Mode für Menschen im Rollstuhl](https://www.zdfheute.de/video/panorama-mode-inklusiv-barrierefrei-video-100.html)  
-  _Sat, 12 Dec 2026 11:10:00 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Israel - Neuer Außenminister Lapid kündigt Kehrtwende in der Diplomatie an](https://www.deutschlandfunk.de/neuer-aussenminister-lapid-kuendigt-kehrtwende-in-der-diplomatie-an-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Miami - Merz trifft Xi und Modi vor G20-Gipfel](https://www.deutschlandfunk.de/merz-trifft-xi-und-modi-vor-g20-gipfel-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nahost - Drei Tote bei israelischem Angriff im Gazastreifen](https://www.deutschlandfunk.de/drei-tote-bei-israelischem-angriff-im-gazastreifen-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Suche nach SPD-Vorsitz - SPD-Arbeitnehmerflügel stellt sich hinter Kandidatur von Hubertus Heil](https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Serbien - Explosionen in Sprengstofffabrik: Zahl der Toten steigt auf 14 - Sicherheitsvorkehrungen werden verstärkt](https://www.deutschlandfunk.de/explosionen-in-sprengstofffabrik-zahl-der-toten-steigt-auf-14-sicherheitsvorkehrungen-werden-verstae-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Haiti - Große Evakuierungsaktion in Bandenhochburg](https://www.deutschlandfunk.de/grosse-evakuierungsaktion-in-bandenhochburg-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Energieversorgung - Brantner (Grüne) kritisiert Regierung wegen niedrigen Füllstands der Gasspeicher](https://www.deutschlandfunk.de/brantner-gruene-kritisiert-regierung-wegen-niedrigen-fuellstands-der-gasspeicher-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [USA - G20-Gipfel in Trumps Golfclub: Das sind die Gäste und Themen in Miami](https://www.deutschlandfunk.de/g20-gipfel-in-trumps-golfclub-das-sind-die-gaeste-und-themen-in-miami-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Fußball-Bundesliga - Hoffenheim schlägt München, Mainz unterliegt Freiburg](https://www.deutschlandfunk.de/hoffenheim-schlaegt-muenchen-mainz-unterliegt-freiburg-104.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Norddeutschland - Schnee und Glätte sorgen für Unfälle und Ausfälle](https://www.deutschlandfunk.de/schnee-und-glaette-sorgen-fuer-unfaelle-und-ausfaelle-104.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Bericht - Bund gibt bis zu fünf Milliarden Euro für klimafreundliche Industrie](https://www.deutschlandfunk.de/bund-gibt-bis-zu-fuenf-milliarden-euro-fuer-klimafreundliche-industrie-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nahost - Journalistenvereinigung FPA fordert ungehinderten Zugang zum Gazastreifen](https://www.deutschlandfunk.de/journalistenvereinigung-fpa-fordert-ungehinderten-zugang-zum-gazastreifen-100.html)  
+  _Sun, 13 Dec 2026 22:29:41 +0100_ · paywall: `False`
 
 ## international
 
