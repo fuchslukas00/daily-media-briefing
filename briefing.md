@@ -1,38 +1,40 @@
 # Daily Briefing
 
-_Generated: 2026-12-17 13:40 UTC_
+_Generated: 2026-12-18 13:13 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Hinweis - Thüringen: Polizeinotruf 110 gestört](https://www.deutschlandfunk.de/thueringen-polizeinotruf-110-gestoert-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — ["House of Lords" - Britischer Premier Burnham will Oberhaus durch gewählten Senat ersetzen](https://www.deutschlandfunk.de/britischer-premier-burnham-will-oberhaus-durch-gewaehlten-senat-ersetzen-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr](https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft](https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage verurteilt](https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-verurteilt-102.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Beitrittsverhandlungen - Ukraine und Moldau nehmen weitere Hürde auf dem Weg in die Europäische Union](https://www.deutschlandfunk.de/ukraine-und-moldau-nehmen-weitere-huerde-auf-dem-weg-in-die-europaeische-union-104.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Klimaschäden - Internationaler Fonds für Klima-Schäden gibt erste Auszahlungen frei](https://www.deutschlandfunk.de/internationaler-fonds-fuer-klima-schaeden-gibt-erste-auszahlungen-frei-104.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Veruntreuungsverdacht - EU-Staatsanwaltschaft durchsucht Sitz der Vox-Partei in Madrid](https://www.deutschlandfunk.de/eu-staatsanwaltschaft-durchsucht-sitz-der-vox-partei-in-madrid-102.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nepal - Regierung verlangt Aufklärung über Tod von UNO-Friedenssoldaten nach israelischem Angriff](https://www.deutschlandfunk.de/regierung-verlangt-aufklaerung-ueber-tod-von-uno-friedenssoldaten-nach-israelischem-angriff-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [USA - Senat stimmt für Importverbot chinesischer Autos bis 2042](https://www.deutschlandfunk.de/senat-stimmt-fuer-importverbot-chinesischer-autos-bis-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Ukraine-Krieg - Tote und Verletzte bei russischen Angriffen](https://www.deutschlandfunk.de/tote-und-verletzte-bei-russischen-angriffen-132.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [SPD - Schwesig bekennt sich zur schwarz-roten Koalition - Union verlangt Kompromissbereitschaft](https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-union-verlangt-kompromissbereitschaft-100.html)  
-  _Thu, 17 Dec 2026 14:20:23 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens](https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Interview der Woche - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg](https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Parteien - Linke will Anwältin Basay-Yildiz als Bundespräsidentin](https://www.deutschlandfunk.de/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin-102.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Kein Sparappell beim Heizen - Reiche (CDU): Bürger haben sich längst auf Energiesparen eingerichtet](https://www.deutschlandfunk.de/reiche-cdu-buerger-haben-sich-laengst-auf-energiesparen-eingerichtet-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Bundesrat - Spritpreisdeckel soll erstmals am 6. Januar greifen](https://www.deutschlandfunk.de/spritpreisdeckel-soll-erstmals-am-6-januar-greifen-102.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Berlin - Pistorius: AfD-Aussagen zu jüdischem Leben sind Lüge und Heuchelei](https://www.deutschlandfunk.de/pistorius-afd-aussagen-zu-juedischem-leben-sind-luege-und-heuchelei-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Potsdam - Brandenburger Landtag lehnt Kündigung von Rundfunkstaatsverträgen nach Vorbild Sachsen-Anhalts ab](https://www.deutschlandfunk.de/brandenburger-landtag-lehnt-kuendigung-von-rundfunkstaatsvertraegen-nach-vorbild-sachsen-anhalts-ab-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Entscheidung der Bundesnetzagentur - Briefporto bei der Deutschen Post steigt so stark wie noch nie](https://www.deutschlandfunk.de/briefporto-bei-der-deutschen-post-steigt-so-stark-wie-noch-nie-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Internet - Bundestag beschließt Speicherpflicht für IP-Adressen](https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Philippinen, Algerien, Malta - Unser Blick in Medien weltweit](https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Australien - Bericht zu Bondi-Beach-Anschlag: Bedrohung für jüdische Australier "fortbestehend"](https://www.deutschlandfunk.de/bericht-zu-bondi-beach-anschlag-bedrohung-fuer-juedische-australier-fortbestehend-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Islam - Erster Jahrgang schließt Ditib-Imamausbildung in Deutschland ab](https://www.deutschlandfunk.de/erster-jahrgang-schliesst-ditib-imamausbildung-in-deutschland-ab-100.html)  
+  _Fri, 18 Dec 2026 14:08:11 +0100_ · paywall: `False`
 
 ## international
 
+- **The Guardian** — [Egypt to train new police force in Gaza after deal with Trump’s Board of Peace](https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump)  
+  _Thu, 17 Dec 2026 21:58:47 GMT_ · paywall: `False`
 - **The Guardian** — [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws)  
   _Thu, 17 Dec 2026 09:45:09 GMT_ · paywall: `False`
 - **The Guardian** — [UK diplomats call for release of UN report on UAE’s role in Sudan civil war](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war)  
@@ -41,19 +43,17 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Tue, 15 Dec 2026 05:00:12 GMT_ · paywall: `False`
 - **The Guardian** — [Morocco appoints first ambassador to Israel to deepen ties](https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador)  
   _Mon, 14 Dec 2026 22:54:23 GMT_ · paywall: `False`
-- **The Guardian** — [Goons for hire: gangs using TikTok to advertise services to Kenyan politicians](https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services)  
-  _Mon, 14 Dec 2026 13:33:39 GMT_ · paywall: `False`
-- **The Guardian** — [Venezuela’s Nicolás Maduro returns to US court to press immunity claim](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)  
-  _Thu, 17 Dec 2026 13:24:54 GMT_ · paywall: `False`
+- **The Guardian** — [ICC seeks arrest of two Venezuelan officials for crimes against humanity](https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela)  
+  _Thu, 17 Dec 2026 19:21:42 GMT_ · paywall: `False`
+- **The Guardian** — [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)  
+  _Thu, 17 Dec 2026 17:52:54 GMT_ · paywall: `False`
+- **The Guardian** — [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)  
+  _Thu, 17 Dec 2026 16:38:44 GMT_ · paywall: `False`
 - **The Guardian** — [‘Demonic activity is alive and well’: the exorcists of the Caribbean](https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession)  
   _Thu, 17 Dec 2026 11:00:40 GMT_ · paywall: `False`
 - **The Guardian** — [Peruvians living with flood risk begin latest climate litigation against German energy company](https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company)  
   _Thu, 17 Dec 2026 05:00:05 GMT_ · paywall: `False`
-- **The Guardian** — [Canada spy chief says Iran probably behind attacks on synagogues and US consulate](https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china)  
-  _Wed, 16 Dec 2026 20:48:09 GMT_ · paywall: `False`
-- **The Guardian** — [New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany)  
-  _Wed, 16 Dec 2026 11:01:36 GMT_ · paywall: `False`
-- **The Guardian** — [Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid](https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid)  
-  _Thu, 17 Dec 2026 10:38:15 GMT_ · paywall: `False`
-- **The Guardian** — [Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims](https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims)  
-  _Thu, 17 Dec 2026 04:40:14 GMT_ · paywall: `False`
+- **The Guardian** — [Record rainfall in Florida and snowfall in China after earthquake cause chaos](https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake)  
+  _Fri, 18 Dec 2026 11:17:06 GMT_ · paywall: `False`
+- **The Guardian** — [RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles)  
+  _Fri, 18 Dec 2026 11:00:06 GMT_ · paywall: `False`
