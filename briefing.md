@@ -1,59 +1,59 @@
 # Daily Briefing
 
-_Generated: 2026-12-22 14:30 UTC_
+_Generated: 2026-12-23 14:13 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Breisgau-Hochschwarzwald - Festnahmen wegen Verdachts auf Vorbereitung eines Brandanschlags auf ein Rüstungsunternehmen](https://www.deutschlandfunk.de/festnahmen-wegen-verdachts-auf-vorbereitung-eines-brandanschlags-auf-ein-ruestungsunternehmen-106.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Verteidigung - EU stellt der Ukraine zehn Milliarden Euro für den Erwerb von Rüstungsgütern bereit](https://www.deutschlandfunk.de/eu-stellt-der-ukraine-zehn-milliarden-euro-fuer-den-erwerb-von-ruestungsguetern-bereit-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Europa - Georgien blockiert Kompromissvorschlag bei Suche nach neuem OSZE-Vorsitz](https://www.deutschlandfunk.de/georgien-blockiert-kompromissvorschlag-bei-suche-nach-neuem-osze-vorsitz-102.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Öffentlich-rechtlicher Rundfunk - Regierung in Sachsen-Anhalt bringt Kündigung von Staatsverträgen auf den Weg](https://www.deutschlandfunk.de/regierung-in-sachsen-anhalt-bringt-kuendigung-von-staatsvertraegen-auf-den-weg-102.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundesratsbeschluss - SPD kritisiert Merz' Nein zur Prüfung von AfD-Verbotsantrag durch Bund-Länder-Gruppe](https://www.deutschlandfunk.de/spd-kritisiert-merz-nein-zur-pruefung-von-afd-verbotsantrag-durch-bund-laender-gruppe-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Arbeitsmarkt - Aktivrente führt zu zehntausenden Beschäftigungsverhältnissen](https://www.deutschlandfunk.de/aktivrente-fuehrt-zu-zehntausenden-beschaeftigungsverhaeltnissen-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Energieversorgung - Bundeswirtschaftsministerin Reiche (CDU) hofft auf Rückkehr zur Atomkraft](https://www.deutschlandfunk.de/bundeswirtschaftsministerin-reiche-cdu-hofft-auf-rueckkehr-zur-atomkraft-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Mahamid-Minderheit - Nigeria schließt Grenzübergänge, um Fluchtbewegung aus Niger zu stoppen](https://www.deutschlandfunk.de/nigeria-schliesst-grenzuebergaenge-um-fluchtbewegung-aus-niger-zu-stoppen-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Hongkong, Mexiko, Pakistan - Unser Blick in Medien weltweit am 22.12.2026](https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-22-12-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Asien - Hongkonger Demokratieaktivist Jimmy Lai im Krankenhaus](https://www.deutschlandfunk.de/hongkonger-demokratieaktivist-jimmy-lai-im-krankenhaus-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Kompromisse statt Reformen - Mehrere Mitglieder der Rentenkommission kritisieren Pläne der Koalition](https://www.deutschlandfunk.de/mehrere-mitglieder-der-rentenkommission-kritisieren-plaene-der-koalition-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [23. Januar - Gewerkschaften kündigen weitere Demonstrationen gegen Sozialpolitik der Bundesregierung an](https://www.deutschlandfunk.de/gewerkschaften-kuendigen-weitere-demonstrationen-gegen-sozialpolitik-der-bundesregierung-an-100.html)  
-  _Tue, 22 Dec 2026 15:10:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen](https://www.deutschlandfunk.de/alt-bundespraesident-gauck-vermisst-bei-kanzler-merz-fuehrungsvermoegen-102.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [AfD-Verbotsprüfung - Merz steht nach kategorischem Nein zur Arbeitsgruppe weiter massiv in der Kritik](https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [AfD - Medienberichte: Sachsen-Anhalts Justizminister stellt verurteilten Gewalttäter als Büroleiter ein](https://www.deutschlandfunk.de/medienberichte-sachsen-anhalts-justizminister-stellt-verurteilten-gewalttaeter-als-bueroleiter-ein-102.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Börse - Banker rechnen für 2027 mit Dividendenzahlungen der Dax-Unternehmen in Rekordhöhe](https://www.deutschlandfunk.de/banker-rechnen-fuer-2027-mit-dividendenzahlungen-der-dax-unternehmen-in-rekordhoehe-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Madrid - Nach Wahlsieg von rechtem Lager: Spanisches Parlament zu erster Sitzung zusammengekommen](https://www.deutschlandfunk.de/nach-wahlsieg-von-rechtem-lager-spanisches-parlament-zu-erster-sitzung-zusammengekommen-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Insolvenzantrag - Bisheriger Miteigentümer Beetz hat nach "Spiegel"-Recherche Angebot für Warenhauskette Galeria abgegeben](https://www.deutschlandfunk.de/bisheriger-miteigentuemer-beetz-hat-nach-spiegel-recherche-angebot-fuer-warenhauskette-galeria-abgeg-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Weniger stationäre Kontrollen - Polen begrüßt flexiblere Regeln Deutschlands an den Grenzen](https://www.deutschlandfunk.de/polen-begruesst-flexiblere-regeln-deutschlands-an-den-grenzen-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben](https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Öffentlich-rechtlicher Rundfunk - Kulturstaatsminister Weimer will mit Landesregierungen über Ausrichtung der Medienpolitik beraten](https://www.deutschlandfunk.de/kulturstaatsminister-weimer-will-mit-landesregierungen-ueber-ausrichtung-der-medienpolitik-beraten-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Stromversorgung - Bundesnetzagentur beteiligt Stromerzeuger und Solaranlagen-Besitzer ab 2029 an Netzkosten](https://www.deutschlandfunk.de/bundesnetzagentur-beteiligt-stromerzeuger-und-solaranlagen-besitzer-ab-2029-an-netzkosten-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — ["Nein, meine Söhne geb' ich nicht" - Reinhard-Mey-Neuaufnahme bringt Friedensdorf International über 120.000 Euro](https://www.deutschlandfunk.de/reinhard-mey-neuaufnahme-bringt-friedensdorf-international-ueber-120-000-euro-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Interview der Woche - Evangelischer Bischof Bilz sieht AfD-Verbotsverfahren skeptisch](https://www.deutschlandfunk.de/evangelischer-bischof-bilz-sieht-afd-verbotsverfahren-skeptisch-100.html)  
+  _Wed, 23 Dec 2026 14:56:13 +0100_ · paywall: `False`
 
 ## international
 
+- **The Guardian** — [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)  
+  _Wed, 23 Dec 2026 06:00:25 GMT_ · paywall: `False`
+- **The Guardian** — [US homeland security orders Somali refugees to leave country or be deported](https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported)  
+  _Wed, 23 Dec 2026 00:55:17 GMT_ · paywall: `False`
 - **The Guardian** — [Ethiopian refugees fleeing fighting told to leave school shelters in Kenya](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting)  
   _Tue, 22 Dec 2026 05:00:56 GMT_ · paywall: `False`
 - **The Guardian** — [King of Egyptian pop Mohamed Mounir dies aged 72](https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies)  
   _Mon, 21 Dec 2026 16:37:32 GMT_ · paywall: `False`
 - **The Guardian** — [Storm Diane batters Spain with 20-metre waves](https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods)  
   _Mon, 21 Dec 2026 09:28:17 GMT_ · paywall: `False`
-- **The Guardian** — [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)  
-  _Sun, 20 Dec 2026 06:00:59 GMT_ · paywall: `False`
-- **The Guardian** — [Equatorial Guinea could send man deported by US back to Eritrea, UN warns](https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation)  
-  _Fri, 18 Dec 2026 20:06:26 GMT_ · paywall: `False`
-- **The Guardian** — [Anglo American mine’s toxic spill into Chilean river creates environmental crisis](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)  
-  _Mon, 21 Dec 2026 16:32:03 GMT_ · paywall: `False`
-- **The Guardian** — [Escalating US threats against Cuba raise fears of surprise attack](https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump)  
-  _Mon, 21 Dec 2026 10:00:31 GMT_ · paywall: `False`
-- **The Guardian** — [Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique](https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order)  
-  _Sun, 20 Dec 2026 23:07:02 GMT_ · paywall: `False`
-- **The Guardian** — [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)  
-  _Sun, 20 Dec 2026 14:09:17 GMT_ · paywall: `False`
-- **The Guardian** — [At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño](https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino)  
-  _Sat, 19 Dec 2026 18:33:08 GMT_ · paywall: `False`
+- **The Guardian** — [US military kills two people in strike on alleged drug boat in Caribbean](https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon)  
+  _Wed, 23 Dec 2026 13:35:13 GMT_ · paywall: `False`
+- **The Guardian** — [Outcry as Mexican vampire author charged with inciting real-life murder](https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico)  
+  _Wed, 23 Dec 2026 12:38:02 GMT_ · paywall: `False`
+- **The Guardian** — [Dozens of miners trapped in Bolivia after flash floods linked to El Niño](https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods)  
+  _Wed, 23 Dec 2026 12:33:43 GMT_ · paywall: `False`
+- **The Guardian** — [Chile charges Anglo American executives over copper mine river spill](https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill)  
+  _Wed, 23 Dec 2026 00:44:34 GMT_ · paywall: `False`
+- **The Guardian** — [Six members of Diego Maradona’s medical team convicted over footballer’s death](https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death)  
+  _Tue, 22 Dec 2026 15:57:53 GMT_ · paywall: `False`
 - **The Guardian** — [Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital)  
-  _Tue, 22 Dec 2026 14:11:48 GMT_ · paywall: `False`
-- **The Guardian** — [Chinese spies thought to have targeted US news site reporting on national security](https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network)  
-  _Tue, 22 Dec 2026 13:13:07 GMT_ · paywall: `False`
+  _Wed, 23 Dec 2026 10:30:22 GMT_ · paywall: `False`
+- **The Guardian** — [China reportedly considering rare earth export ban after US curbs on AI chips](https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)  
+  _Wed, 23 Dec 2026 10:23:24 GMT_ · paywall: `False`
