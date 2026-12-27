@@ -1,40 +1,40 @@
 # Daily Briefing
 
-_Generated: 2026-12-26 13:37 UTC_
+_Generated: 2026-12-27 13:51 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt](https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nach Wochen am Münchner Flughafen - SPD und Linke kritisieren die Zurückweisung einer syrischen Mutter und Tochter](https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-zurueckweisung-einer-syrischen-mutter-und-tochter-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote](https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Vorsorglich festgenommen - Islamistischer Gefährder in Berlin wieder frei](https://www.deutschlandfunk.de/islamistischer-gefaehrder-in-berlin-wieder-frei-102.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Technische Probleme - Gepäckaufgabe am Düsseldorfer Flughafen zwischenzeitlich gestört](https://www.deutschlandfunk.de/gepaeckaufgabe-am-duesseldorfer-flughafen-zwischenzeitlich-gestoert-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Interview - Melnyk bezeichnet AfD als "fünfte Kolonne" Putins](https://www.deutschlandfunk.de/melnyk-bezeichnet-afd-als-fuenfte-kolonne-putins-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Asien - Hasina plant Rückkehr nach Bangladesch bis Montag](https://www.deutschlandfunk.de/hasina-plant-rueckkehr-nach-bangladesch-bis-montag-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Lawinengefahr in Österreich - Mehrere Straßen in Tirol nach starkem Schneefall gesperrt](https://www.deutschlandfunk.de/mehrere-strassen-in-tirol-nach-starkem-schneefall-gesperrt-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Viruskrankheit - Zahl der Ebola-Toten im Kongo steigt auf mehr als 7.000](https://www.deutschlandfunk.de/zahl-der-ebola-toten-im-kongo-steigt-auf-mehr-als-7-000-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Antisemitismus - Direktorin des Jüdischen Museums in Frankfurt kritisiert fehlenden Einsatz der Zivilgesellschaft](https://www.deutschlandfunk.de/direktorin-des-juedischen-museums-in-frankfurt-kritisiert-fehlenden-einsatz-der-zivilgesellschaft-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt](https://www.deutschlandfunk.de/wieder-proteste-von-regierungsgegnern-in-tel-aviv-angekuendigt-100.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl](https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html)  
-  _Sat, 26 Dec 2026 14:05:52 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nach Ende der Waffenruhe - Ukraine meldet zehn Tote nach russischen Angriffen](https://www.deutschlandfunk.de/ukraine-meldet-zehn-tote-nach-russischen-angriffen-102.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen](https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba](https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen](https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung](https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Libanon - Flugverkehr nach Hisbollah-Aktionen wieder geöffnet](https://www.deutschlandfunk.de/flugverkehr-nach-hisbollah-aktionen-wieder-geoeffnet-102.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Geschichte - SED-Opferbeauftragte will Angriffen auf Erinnerungskultur entschieden entgegentreten](https://www.deutschlandfunk.de/sed-opferbeauftragte-will-angriffen-auf-erinnerungskultur-entschieden-entgegentreten-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [DDR-Geschichte - Bald längere Wartezeiten bei Einblick in Stasi-Unterlagen](https://www.deutschlandfunk.de/bald-laengere-wartezeiten-bei-einblick-in-stasi-unterlagen-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Parteien - SPD-Generalsekretär Klüssendorf kündigt Kurswechsel bei Außenpolitik an](https://www.deutschlandfunk.de/spd-generalsekretaer-kluessendorf-kuendigt-kurswechsel-bei-aussenpolitik-an-102.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Erscheinungsbild von Schwarz-Rot - Kretschmer: Koalitionsbruch im Bund wäre "Harakiri"](https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — [Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch](https://www.deutschlandfunk.de/kassen-sehen-sieben-tage-garantie-fuer-facharztbesuche-kritisch-100.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
+- **Deutschlandfunk** — ["Tatsächlich herrscht hier Chaos" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn](https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html)  
+  _Sun, 27 Dec 2026 14:48:03 +0100_ · paywall: `False`
 
 ## international
 
 - **The Guardian** — [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)  
-  _Sat, 26 Dec 2026 12:00:22 GMT_ · paywall: `False`
+  _Sun, 27 Dec 2026 11:27:19 GMT_ · paywall: `False`
 - **The Guardian** — [Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)  
   _Sat, 26 Dec 2026 07:15:27 GMT_ · paywall: `False`
 - **The Guardian** — [Trump administration blocked from deporting Somali immigrants admitted as refugees](https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump)  
