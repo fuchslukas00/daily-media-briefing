@@ -1,35 +1,35 @@
 # Daily Briefing
 
-_Generated: 2026-12-29 15:21 UTC_
+_Generated: 2026-12-30 14:39 UTC_
 
 This is an RSS-based briefing (v1). Summaries are feed snippets, not full-article text.
 
 ## germany
 
-- **Deutschlandfunk** — [Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr](https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [New York - UNO-Sicherheitsrat befasst sich mit US-Angriff auf Kuba](https://www.deutschlandfunk.de/uno-sicherheitsrat-befasst-sich-mit-us-angriff-auf-kuba-102.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Hohe Mietpreise - Hamburg will Kurzzeit-Wohnungen stärker regulieren](https://www.deutschlandfunk.de/hamburg-will-kurzzeit-wohnungen-staerker-regulieren-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Bundestag - SPD-Parlamentsgeschäftsführer Wiese für Abschaffung der Geheimhaltung bei Kanzlerwahl](https://www.deutschlandfunk.de/spd-parlamentsgeschaeftsfuehrer-wiese-fuer-abschaffung-der-geheimhaltung-bei-kanzlerwahl-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig](https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Zukunft ungewiss - Welche Funktion die Ministerpräsidentenkonferenz Ost hat](https://www.deutschlandfunk.de/welche-funktion-die-ministerpraesidentenkonferenz-ost-hat-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Regierungswechsel - Spanischer Oppositionsführer Feijoo mit Regierungsbildung beauftragt](https://www.deutschlandfunk.de/spanischer-oppositionsfuehrer-feijoo-mit-regierungsbildung-beauftragt-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Ausnahmeklausel der EU-Haushaltskriterien - Parlament in Italien billigt Haushalt 2027 mit höherem Defizit](https://www.deutschlandfunk.de/parlament-in-italien-billigt-haushalt-2027-mit-hoeherem-defizit-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung](https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [USA - Innenpolitische Kritik an Trump für Kuba-Angriffe](https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Zeitungsbericht - Ukrainische Einheiten haben offenbar gegen Truppen des syrischen Machthabers Assad gekämpft](https://www.deutschlandfunk.de/ukrainische-einheiten-haben-offenbar-gegen-truppen-des-syrischen-machthabers-assad-gekaempft-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
-- **Deutschlandfunk** — [Rumänien, Simbabwe, Japan - Unser Blick in Medien weltweit am 29. Dezember 2026](https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-29-dezember-100.html)  
-  _Tue, 29 Dec 2026 16:10:20 +0100_ · paywall: `False`
+- **ZDF heute** — [Rentenreform: Was auf die verschiedenen Generationen zukommt](https://www.zdfheute.de/wirtschaft/rente-rentenreform-altersvorsorge-muetterrente-altersvorsorgedepot-100.html)  
+  _Wed, 30 Dec 2026 11:48:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Alle Vermissten tot geborgen: "Herber Rückschlag" für Retter](https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html)  
+  _Wed, 30 Dec 2026 15:20:00 +0100_ · paywall: `False`
+- **ZDF heute** — [So teuer könnten Diesel und Benzin nach Silvester werden](https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html)  
+  _Wed, 30 Dec 2026 05:52:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Angriff auf Kuba: US-Regierung agiert "nach Lust und Laune"](https://www.zdfheute.de/politik/ausland/us-angriff-kuba-voelkerrecht-100.html)  
+  _Tue, 29 Dec 2026 22:36:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Rubio: "Wollen keine Herrschaft" über Kuba](https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html)  
+  _Wed, 30 Dec 2026 08:02:00 +0100_ · paywall: `False`
+- **ZDF heute** — [US-Angriff auf Kuba: Berlin wird deutlicher](https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html)  
+  _Wed, 30 Dec 2026 14:16:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Polizei ermittelt nach Brand in Langenhagen](https://www.zdfheute.de/video/panorama-langenhagen-wohnungsbrand-100.html)  
+  _Wed, 30 Dec 2026 10:13:52 +0100_ · paywall: `False`
+- **ZDF heute** — [Hopps Tränen über WM-Aus](https://www.zdfheute.de/sport/video/darts-wm-max-hopp-100.html)  
+  _Wed, 30 Dec 2026 12:25:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Waldmattensee wird zu "Lake Ontario"](https://www.zdfheute.de/video/panorama-lake-ontario-baggersee-video-100.html)  
+  _Wed, 30 Dec 2026 10:04:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Großer Andrang an den Tankstellen](https://www.zdfheute.de/video/panorama-warteschlange-tankstellen-preise-video-100.html)  
+  _Wed, 30 Dec 2026 12:06:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Hogwarts-Zug für Kinder in der Ukraine](https://www.zdfheute.de/video/panorama-hogwarts-express-ukraine-weihnachten-kinder-video-100.html)  
+  _Wed, 30 Dec 2026 11:16:00 +0100_ · paywall: `False`
+- **ZDF heute** — [Crans-Montana: Agata überlebte mit schweren Verbrennungen](https://www.zdfheute.de/video/crans-montana-agata-katastrophe-ueberlebt-video-100.html)  
+  _Wed, 30 Dec 2026 08:32:00 +0100_ · paywall: `False`
 
 ## international
 
@@ -43,17 +43,17 @@ This is an RSS-based briefing (v1). Summaries are feed snippets, not full-articl
   _Sun, 27 Dec 2026 11:27:19 GMT_ · paywall: `False`
 - **The Guardian** — [Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)  
   _Sat, 26 Dec 2026 07:15:27 GMT_ · paywall: `False`
-- **The Guardian** — [Burnham stops short of saying US breached international law with strikes on Cuba](https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband)  
-  _Tue, 29 Dec 2026 14:57:07 GMT_ · paywall: `False`
-- **The Guardian** — [Divided and evasive: US allies’ response to Cuba attack fails credibility test again](https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis)  
-  _Tue, 29 Dec 2026 13:28:39 GMT_ · paywall: `False`
-- **The Guardian** — [Misinformation quickly circulates online in hours after US attack on Cuba](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba)  
-  _Tue, 29 Dec 2026 13:00:54 GMT_ · paywall: `False`
-- **The Guardian** — [Experts and officials question what’s next after Trump’s strikes on Cuba](https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba)  
-  _Tue, 29 Dec 2026 13:00:54 GMT_ · paywall: `False`
-- **The Guardian** — [First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks](https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks)  
-  _Tue, 29 Dec 2026 11:09:31 GMT_ · paywall: `False`
-- **The Guardian** — [Extreme snowfall kills at least nine in Kashmir region](https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan)  
-  _Mon, 28 Dec 2026 09:36:50 GMT_ · paywall: `False`
-- **The Guardian** — [China hopes boosting childcare will address looming demographic crisis](https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline)  
-  _Sat, 26 Dec 2026 10:00:18 GMT_ · paywall: `False`
+- **The Guardian** — [Cuba’s drones never posed threat to US, says Cuban president – live updates](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)  
+  _Wed, 30 Dec 2026 14:16:17 GMT_ · paywall: `False`
+- **The Guardian** — [Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike](https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack)  
+  _Wed, 30 Dec 2026 13:02:45 GMT_ · paywall: `False`
+- **The Guardian** — [Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say](https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert)  
+  _Wed, 30 Dec 2026 08:00:13 GMT_ · paywall: `False`
+- **The Guardian** — [US isolated as UN security council members condemn attack on Cuba](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)  
+  _Wed, 30 Dec 2026 06:05:02 GMT_ · paywall: `False`
+- **The Guardian** — [Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk)  
+  _Tue, 29 Dec 2026 21:03:34 GMT_ · paywall: `False`
+- **The Guardian** — [Dune: Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)  
+  _Wed, 30 Dec 2026 05:40:44 GMT_ · paywall: `False`
+- **The Guardian** — [China nearing completion of new military runway in disputed South China Sea](https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea)  
+  _Wed, 30 Dec 2026 04:00:10 GMT_ · paywall: `False`
